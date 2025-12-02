@@ -1,0 +1,19 @@
+/*
+
+created by:connor
+created on: 8/7
+
+Context - this migration file changes the column name of DB in the query log tracker to environment to reflect what it is we are looking at
+
+*\
+
+
+-- check col name
+describe table CISTERN_EXPERIMENTAL.EXPERIMENTAL.WBR_UPDATE_AUDIT_LOG_QUERY_RUNNER;
+
+--rename column
+ALTER TABLE CISTERN_EXPERIMENTAL.EXPERIMENTAL.WBR_UPDATE_AUDIT_LOG_QUERY_RUNNER RENAME COLUMN db TO environment;
+
+
+--check update was successful
+describe table CISTERN_EXPERIMENTAL.EXPERIMENTAL.WBR_UPDATE_AUDIT_LOG_QUERY_RUNNER;

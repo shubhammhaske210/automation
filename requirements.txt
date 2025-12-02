@@ -1,0 +1,8 @@
+snowflake==0.12.1
+google-api-python-client==2.144.0
+google-api-core==2.19.1rc0
+google-auth-oauthlib==1.2.0
+looker-sdk==24.10.0
+pandas==2.2.2
+gspread==6.1.2
+gspread-dataframe==4.0.0
